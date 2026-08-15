@@ -1,10 +1,12 @@
 pipeline {
-    agent any
+    agent {
+        label 'built-in'
+    }
 
     stages {
         stage('Build') {
             steps {
-                echo 'Hello Megha! GitHub and Jenkins connected successfully.'
+                echo 'Hello Megha'
             }
         }
     }
